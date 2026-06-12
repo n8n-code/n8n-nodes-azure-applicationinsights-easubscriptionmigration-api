@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevAzureApplicationinsightsEasubscriptionmigrationApi",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-applicationinsights-easubscriptionmigration-api"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-applicationinsights-easubscriptionmigration-api?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
